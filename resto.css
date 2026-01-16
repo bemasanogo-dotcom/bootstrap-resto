@@ -1,0 +1,120 @@
+/* =========================
+   VARIABLES GLOBALES
+========================= */
+:root {
+  --primary-color: #f4a261;
+  --dark-color: #1d1d1d;
+  --light-color: #f8f9fa;
+}
+
+/* =========================
+   GLOBAL
+========================= */
+body {
+  font-family: "Segoe UI", sans-serif;
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar-brand {
+  color: var(--primary-color) !important;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--primary-color) !important;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero-overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+section.vh-100 {
+  position: relative;
+}
+
+section.vh-100::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+section.vh-100 .container {
+  position: relative;
+  z-index: 1;
+}
+
+section.vh-100 h1 {
+  text-transform: uppercase;
+}
+
+/* =========================
+   MENU CARDS
+========================= */
+.card {
+  border: none;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card-title {
+  color: var(--primary-color);
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* =========================
+   A PROPOS
+========================= */
+.bg-light {
+  background-color: #fdfdfd !important;
+}
+
+/* =========================
+   FORMULAIRE
+========================= */
+.form-control {
+  border-radius: 0;
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: none;
+}
+
+.btn-dark {
+  background-color: var(--dark-color);
+  border: none;
+}
+
+.btn-dark:hover {
+  background-color: var(--primary-color);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  font-size: 0.9rem;
+}
